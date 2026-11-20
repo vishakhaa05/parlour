@@ -1,0 +1,110 @@
+[
+  {
+    "_id": "doc_mv95y0ttw0lmi",
+    "name": "Admin Owner",
+    "email": "owner@parlour.com",
+    "password": "$2b$10$maB.DcOZDU986TEJylfAv.COXyUYZSaHhogAtz.MXHks2hndsPse2",
+    "role": "owner",
+    "status": "Active",
+    "phone": "+91 98765 43210",
+    "joinDate": "2026-10-15",
+    "createdAt": "2026-10-15T06:34:03.569Z",
+    "updatedAt": "2026-10-15T06:34:03.569Z"
+  },
+  {
+    "_id": "doc_mv964g9degpyp",
+    "name": "Test Customer",
+    "email": "testuser_1792046342404@example.com",
+    "password": "$2b$10$p14mJdINrTJqxZWwx9GWXuKGmAqoYmRmUOx/fy05.NR8PmHy20xAS",
+    "role": "user",
+    "status": "Active",
+    "phone": "9876500000",
+    "joinDate": "2026-10-15",
+    "createdAt": "2026-10-15T06:39:03.506Z",
+    "updatedAt": "2026-10-15T06:39:03.506Z"
+  },
+  {
+    "_id": "doc_mv96bfssulkub",
+    "name": "Test Customer",
+    "email": "testuser_1792046668977@example.com",
+    "password": "$2b$10$CyamFckfOIJu5KiTPhSTNebb3L5Vs8eFa595rW.JnFuDTqe66qnhy",
+    "role": "user",
+    "status": "Active",
+    "phone": "9876500000",
+    "joinDate": "2026-10-15",
+    "createdAt": "2026-10-15T06:44:29.500Z",
+    "updatedAt": "2026-10-15T06:44:29.500Z"
+  },
+  {
+    "_id": "doc_mv99544f7sbfu",
+    "name": "Test Customer",
+    "email": "testuser_1792051409643@example.com",
+    "password": "$2b$10$b6n/PHCQEE6TRBya5m.w5.fF57AkVJFlNMB3RqT1/JWNegmTcHBRG",
+    "role": "user",
+    "status": "Active",
+    "phone": "9876500000",
+    "joinDate": "2026-10-15",
+    "createdAt": "2026-10-15T08:03:33.279Z",
+    "updatedAt": "2026-10-15T08:03:33.279Z"
+  },
+  {
+    "_id": "doc_mv99c9pme9sxu",
+    "name": "Test Customer",
+    "email": "testuser_1792051739865@example.com",
+    "password": "$2b$10$hhuyVXqI3UTdHzdB6.cMCuj6aobEpppjeDlGEk7b2DFkiF64lOCq.",
+    "role": "user",
+    "status": "Active",
+    "phone": "9876500000",
+    "joinDate": "2026-10-15",
+    "createdAt": "2026-10-15T08:09:07.114Z",
+    "updatedAt": "2026-10-15T08:09:07.114Z"
+  },
+  {
+    "_id": "doc_mv9bfm6bgp15d",
+    "name": "vishakha",
+    "email": "vishakha@gmail.com",
+    "password": "$2b$10$wznlfgNiXDhBfSfYAUk8GOk99mq7.AuplBDgLKtCWKS0aeQW2UdXa",
+    "role": "user",
+    "status": "Active",
+    "phone": "9876543210",
+    "joinDate": "2026-10-15",
+    "createdAt": "2026-10-15T09:07:42.467Z",
+    "updatedAt": "2026-10-15T09:07:42.467Z"
+  },
+  {
+    "_id": "doc_mvjn5qjuh14is",
+    "name": "Test Customer",
+    "email": "testuser_1792679616300@example.com",
+    "password": "$2b$10$B3SXEtXyjHh9S4LBU8mNou7Qhtbcaw6.iBbO6G815DK6dIkYkRZDG",
+    "role": "user",
+    "status": "Active",
+    "phone": "9876500000",
+    "joinDate": "2026-10-22",
+    "createdAt": "2026-10-22T14:33:38.730Z",
+    "updatedAt": "2026-10-22T14:33:38.730Z"
+  },
+  {
+    "_id": "doc_mvjnjj3q9wfny",
+    "name": "Test Customer",
+    "email": "testuser_1792680261835@example.com",
+    "password": "$2b$10$mEuzwxRpbB8fOKXaPacqXeXwct2/tL5iHz9J1E1Nt5da49nvCkfyu",
+    "role": "user",
+    "status": "Active",
+    "phone": "9876500000",
+    "joinDate": "2026-10-22",
+    "createdAt": "2026-10-22T14:44:22.262Z",
+    "updatedAt": "2026-10-22T14:44:22.262Z"
+  },
+  {
+    "_id": "doc_mvjo3zw81ebrj",
+    "name": "Test Customer",
+    "email": "testuser_1792681216706@example.com",
+    "password": "$2b$10$RS6QEn02bHa6r2e8XY3/zeDG.kJxrd8iCPgo./ZZf3yqY697PxNhe",
+    "role": "user",
+    "status": "Active",
+    "phone": "9876500000",
+    "joinDate": "2026-10-22",
+    "createdAt": "2026-10-22T15:00:17.144Z",
+    "updatedAt": "2026-10-22T15:00:17.144Z"
+  }
+]

@@ -1,0 +1,146 @@
+[
+  {
+    "_id": "doc_gal_party_01",
+    "title": "Evening Glam Party Makeover",
+    "category": "Party Makeup & Makeover",
+    "tags": [
+      "Party Makeup",
+      "Glam",
+      "Evening Glow",
+      "Smokey Eye"
+    ],
+    "description": "Stunning dewy party makeover with subtle smokey eyes and rose nude lips for special celebrations.",
+    "base64String": "/image1.png",
+    "isPublished": true,
+    "isActive": true,
+    "uploadDate": "2026-10-10",
+    "createdAt": "2026-10-10T10:00:00.000Z",
+    "updatedAt": "2026-10-10T10:00:00.000Z"
+  },
+  {
+    "_id": "doc_gal_bridal_01",
+    "title": "Royal HD Bridal Transformation",
+    "category": "Bridal Makeup & Makeover",
+    "tags": [
+      "Bridal",
+      "HD Makeup",
+      "Traditional",
+      "Wedding Glow"
+    ],
+    "description": "Flawless full bridal makeup including traditional jewelry setting, waterproof HD base, and custom lip contouring.",
+    "base64String": "/image3.png",
+    "isPublished": true,
+    "isActive": true,
+    "uploadDate": "2026-10-11",
+    "createdAt": "2026-10-11T11:00:00.000Z",
+    "updatedAt": "2026-10-11T11:00:00.000Z"
+  },
+  {
+    "_id": "doc_gal_hair_01",
+    "title": "Keratin Smoothing & Hollywood Waves",
+    "category": "Hair Styling & Hairstyles",
+    "tags": [
+      "Hair Styling",
+      "Keratin",
+      "Waves",
+      "Bridal Hairstyle"
+    ],
+    "description": "Silky frizz-free finish with textured Hollywood waves, adding bounce and high-gloss shine.",
+    "base64String": "/image2.png",
+    "isPublished": true,
+    "isActive": true,
+    "uploadDate": "2026-10-12",
+    "createdAt": "2026-10-12T09:30:00.000Z",
+    "updatedAt": "2026-10-12T09:30:00.000Z"
+  },
+  {
+    "_id": "doc_gal_nail_01",
+    "title": "Rose Gold Chrome Nail Extensions",
+    "category": "Nail Art",
+    "tags": [
+      "Nail Art",
+      "Chrome",
+      "Gel Extension",
+      "Pastel"
+    ],
+    "description": "Hand-painted intricate chrome floral accents on custom gel extensions for an elegant festive look.",
+    "base64String": "/image1.png",
+    "isPublished": true,
+    "isActive": true,
+    "uploadDate": "2026-10-12",
+    "createdAt": "2026-10-12T14:15:00.000Z",
+    "updatedAt": "2026-10-12T14:15:00.000Z"
+  },
+  {
+    "_id": "doc_gal_mani_01",
+    "title": "Organic Rose Blossom Manicure",
+    "category": "Manicure",
+    "tags": [
+      "Manicure",
+      "Organic",
+      "Cuticle Care",
+      "Hand Spa"
+    ],
+    "description": "Gentle cuticle therapy, dead sea salt scrub, rose petal infusion, and nourishing collagen hand massage.",
+    "base64String": "/image2.png",
+    "isPublished": true,
+    "isActive": true,
+    "uploadDate": "2026-10-13",
+    "createdAt": "2026-10-13T12:00:00.000Z",
+    "updatedAt": "2026-10-13T12:00:00.000Z"
+  },
+  {
+    "_id": "doc_gal_pedi_01",
+    "title": "Eucalyptus Detox Spa Pedicure",
+    "category": "Pedicure",
+    "tags": [
+      "Pedicure",
+      "Spa",
+      "Callus Care",
+      "Foot Care"
+    ],
+    "description": "Revitalizing foot soak with organic eucalyptus essential oil, heel smoothing scrub, and moisturizing mask.",
+    "base64String": "/image3.png",
+    "isPublished": true,
+    "isActive": true,
+    "uploadDate": "2026-10-13",
+    "createdAt": "2026-10-13T16:00:00.000Z",
+    "updatedAt": "2026-10-13T16:00:00.000Z"
+  },
+  {
+    "_id": "doc_gal_foot_01",
+    "title": "Herbal Acupressure Foot Massage",
+    "category": "Foot Massage",
+    "tags": [
+      "Foot Massage",
+      "Reflexology",
+      "Stress Relief",
+      "Acupressure"
+    ],
+    "description": "Targeted pressure point therapy using warm sesame and camphor oil to alleviate fatigue and restore balance.",
+    "base64String": "/hero.png",
+    "isPublished": true,
+    "isActive": true,
+    "uploadDate": "2026-10-14",
+    "createdAt": "2026-10-14T11:45:00.000Z",
+    "updatedAt": "2026-10-14T11:45:00.000Z"
+  },
+  {
+    "_id": "doc_gal_other_01",
+    "title": "24K Gold Youth Radiance Facial",
+    "category": "Other Treatments",
+    "tags": [
+      "Facial",
+      "24K Gold",
+      "Anti-Aging",
+      "Skin Rejuvenation"
+    ],
+    "description": "Pure 24-karat gold leaf treatment infused with botanical peptides for instantaneous hydration and luminous complexion.",
+    "base64String": "/image1.png",
+    "isPublished": true,
+    "isActive": true,
+    "uploadDate": "2026-10-14",
+    "createdAt": "2026-10-14T15:20:00.000Z",
+    "updatedAt": "2026-10-14T15:20:00.000Z"
+  }
+]

@@ -1,33 +1,31 @@
 require('dotenv').config();
-const mongoose = require('mongoose');
-const User = require('./models/User');
-const Appointment = require('./models/Appointment');
+const { connectDB, ensureInitialSeed, getModel } = require('./db');
+const bcrypt = require('bcryptjs');
 
-const mockUsers = [
-  { name: 'Aditi Sharma', email: 'aditi.s@example.com', joinDate: '2023-05-12', status: 'Active' },
-  { name: 'Priya Patel', email: 'priya.p@example.com', joinDate: '2023-05-14', status: 'Active' },
-  { name: 'Rahul Verma', email: 'rahul.v@example.com', joinDate: '2023-05-15', status: 'Inactive' },
-  { name: 'Sneha Gupta', email: 'sneha.g@example.com', joinDate: '2023-05-18', status: 'Active' },
-];
+async function seed() {
+  console.log('--- Starting Database Seeder ---');
+  await connectDB();
+  await ensureInitialSeed();
 
-const mockAppointments = [
-  { user: 'Aditi Sharma', service: 'Glowing Facial', date: '2023-05-20', time: '10:00 AM', amount: '₹2500', status: 'Confirmed' },
-  { user: 'Priya Patel', service: 'Keratin Treatment', date: '2023-05-20', time: '12:30 PM', amount: '₹8000', status: 'Pending' },
-  { user: 'Neha Singh', service: 'Aroma Massage', date: '2023-05-21', time: '04:00 PM', amount: '₹4000', status: 'Confirmed' },
-];
+  const User = getModel('User');
+  const Package = getModel('Package');
+  const Appointment = getModel('Appointment');
+  const GalleryImage = getModel('GalleryImage');
 
-mongoose.connect(process.env.MONGODB_URI || 'mongodb://localhost:27017/parlour').then(async () => {
-  console.log('Connected to MongoDB for seeding');
-  
-  await User.deleteMany({});
-  await Appointment.deleteMany({});
-  
-  await User.insertMany(mockUsers);
-  await Appointment.insertMany(mockAppointments);
-  
-  console.log('Database seeded!');
+  console.log('\n--- Seeding Summary ---');
+  console.log(`Users in database: ${await User.countDocuments()}`);
+  console.log(`Packages in database: ${await Package.countDocuments()}`);
+  console.log(`Appointments in database: ${await Appointment.countDocuments()}`);
+  console.log(`Gallery images in database: ${await GalleryImage.countDocuments()}`);
+
+  const ownerEmail = (process.env.OWNER_EMAIL || 'owner@parlour.com').toLowerCase();
+  console.log(`\nOwner Account: ${ownerEmail}`);
+  console.log(`Default Password: ${process.env.OWNER_PASSWORD || 'Owner@Parlour123'}`);
+  console.log('--------------------------------\n');
   process.exit(0);
-}).catch(err => {
-  console.error(err);
+}
+
+seed().catch(err => {
+  console.error('Seeding failed:', err);
   process.exit(1);
 });

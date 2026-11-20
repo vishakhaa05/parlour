@@ -1,0 +1,161 @@
+[
+  {
+    "_id": "pkg_skin_01",
+    "name": "Facial",
+    "category": "Skin Care",
+    "price": "₹300 – ₹1,250",
+    "duration": "45–60 mins",
+    "desc": "Refresh your skin with relaxing facial treatments designed to cleanse, nourish and enhance your natural glow.",
+    "includes": [
+      "Deep Pore Cleansing",
+      "Steam & Exfoliation",
+      "Nourishing Glow Mask",
+      "Relaxing Face & Neck Massage"
+    ],
+    "image": "/images/facial-treatment.jpg",
+    "status": "Active",
+    "isFeatured": true,
+    "order": 1,
+    "createdAt": "2026-10-31T10:00:00.000Z",
+    "updatedAt": "2026-10-31T10:00:00.000Z"
+  },
+  {
+    "_id": "pkg_hair_01",
+    "name": "Hair Spa",
+    "category": "Hair Care",
+    "price": "₹800",
+    "duration": "60 mins",
+    "desc": "Relaxing hair spa treatment to nourish your hair and improve its softness and shine.",
+    "includes": [
+      "Scalp Detox Massage",
+      "Deep Conditioning Cream",
+      "Steam Therapy",
+      "Gentle Blow Dry"
+    ],
+    "image": "/images/hair-spa.jpg",
+    "status": "Active",
+    "isFeatured": true,
+    "order": 2,
+    "createdAt": "2026-10-31T10:05:00.000Z",
+    "updatedAt": "2026-10-31T10:05:00.000Z"
+  },
+  {
+    "_id": "pkg_hair_02",
+    "name": "Haircut",
+    "category": "Hair Care",
+    "price": "₹250",
+    "duration": "30 mins",
+    "desc": "Professional haircut services to give your hair a fresh and stylish look.",
+    "includes": [
+      "Hair Texture Consultation",
+      "Precision Cut & Trimming",
+      "Styling & Setting"
+    ],
+    "image": "/images/haircut.jpg",
+    "status": "Active",
+    "isFeatured": true,
+    "order": 3,
+    "createdAt": "2026-10-31T10:10:00.000Z",
+    "updatedAt": "2026-10-31T10:10:00.000Z"
+  },
+  {
+    "_id": "pkg_body_01",
+    "name": "Full Body Wax",
+    "category": "Body Care",
+    "price": "₹800",
+    "duration": "60 mins",
+    "desc": "Full body waxing service for smooth and well-groomed skin.",
+    "includes": [
+      "Skin Pre-Cleanse & Prep",
+      "Gentle Organic Wax Application",
+      "Post-Wax Soothing Aloe Gel"
+    ],
+    "image": "/images/body-wax.jpg",
+    "status": "Active",
+    "isFeatured": true,
+    "order": 4,
+    "createdAt": "2026-10-31T10:15:00.000Z",
+    "updatedAt": "2026-10-31T10:15:00.000Z"
+  },
+  {
+    "_id": "pkg_body_02",
+    "name": "Manicure & Pedicure",
+    "category": "Body Care",
+    "price": "₹600",
+    "duration": "60 mins",
+    "desc": "Complete hand and foot care with nail grooming and a relaxing beauty treatment.",
+    "includes": [
+      "Warm Herbal Soak",
+      "Nail Shaping & Cuticle Care",
+      "Exfoliating Scrub",
+      "Hydrating Hand & Foot Massage"
+    ],
+    "image": "/images/nail-art.jpg",
+    "status": "Active",
+    "isFeatured": true,
+    "order": 5,
+    "createdAt": "2026-10-31T10:20:00.000Z",
+    "updatedAt": "2026-10-31T10:20:00.000Z"
+  },
+  {
+    "_id": "pkg_makeup_01",
+    "name": "Party Makeup",
+    "category": "Makeup & Bridal",
+    "price": "₹800",
+    "duration": "60 mins",
+    "desc": "Beautiful party makeup to help you look confident and elegant for special occasions.",
+    "includes": [
+      "Skin Primer & Base Preparation",
+      "Eye Makeup & Lash Setting",
+      "Lip Color & Highlight",
+      "Long-Lasting Setting Mist"
+    ],
+    "image": "/images/party-makeup.jpg",
+    "status": "Active",
+    "isFeatured": true,
+    "order": 6,
+    "createdAt": "2026-10-31T10:25:00.000Z",
+    "updatedAt": "2026-10-31T10:25:00.000Z"
+  },
+  {
+    "_id": "pkg_makeup_02",
+    "name": "Engagement Makeup",
+    "category": "Makeup & Bridal",
+    "price": "₹2,000",
+    "duration": "90 mins",
+    "desc": "Elegant makeup styling for your special engagement celebration.",
+    "includes": [
+      "HD Flawless Skin Base",
+      "Contouring & Strobing",
+      "Dramatic Eye Styling & Lashes",
+      "Hairstyling Assistance"
+    ],
+    "image": "/images/bridal-makeup.jpg",
+    "status": "Active",
+    "isFeatured": true,
+    "order": 7,
+    "createdAt": "2026-10-31T10:30:00.000Z",
+    "updatedAt": "2026-10-31T10:30:00.000Z"
+  },
+  {
+    "_id": "pkg_makeup_03",
+    "name": "Bridal Makeup",
+    "category": "Makeup & Bridal",
+    "price": "Contact for Pricing",
+    "specialBenefit": "One complimentary makeup service with the bridal booking.",
+    "duration": "120 mins",
+    "desc": "Professional bridal makeup to make your special day memorable.",
+    "includes": [
+      "Waterproof HD Bridal Base",
+      "Jewelry, Saree & Dupatta Draping",
+      "Premium False Lashes",
+      "Complimentary Guest Makeup Service"
+    ],
+    "image": "/images/bridal-makeup.jpg",
+    "status": "Active",
+    "isFeatured": true,
+    "order": 8,
+    "createdAt": "2026-10-31T10:35:00.000Z",
+    "updatedAt": "2026-10-31T10:35:00.000Z"
+  }
+]

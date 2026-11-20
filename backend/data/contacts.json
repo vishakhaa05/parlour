@@ -1,0 +1,76 @@
+[
+  {
+    "_id": "doc_mv96bgwwlch03",
+    "name": "Interested Client",
+    "email": "client@example.com",
+    "phone": "9876543219",
+    "message": "Hello, do you have special discounts for bridal makeup?",
+    "status": "New",
+    "createdAt": "2026-10-15T06:44:30.944Z",
+    "updatedAt": "2026-10-15T06:44:30.944Z"
+  },
+  {
+    "_id": "doc_mv977vr2x36mo",
+    "name": "Priya Sharma",
+    "email": "priya@example.com",
+    "phone": "",
+    "message": "Hello, I would like to inquire about bridal package",
+    "status": "New",
+    "createdAt": "2026-10-15T07:09:43.166Z",
+    "updatedAt": "2026-10-15T07:09:43.166Z"
+  },
+  {
+    "_id": "doc_mv995adhf6l46",
+    "name": "Priya Sharma",
+    "email": "priya.sharma@example.com",
+    "phone": "+91 98765 43210",
+    "message": "Looking for a pre-bridal package and traditional bridal makeover.",
+    "status": "New",
+    "createdAt": "2026-10-15T08:03:41.381Z",
+    "updatedAt": "2026-10-15T08:03:41.381Z"
+  },
+  {
+    "_id": "doc_mv99cdq20mz5l",
+    "name": "Priya Sharma",
+    "email": "priya.sharma@example.com",
+    "phone": "+91 98765 43210",
+    "serviceOfInterest": "Bridal Makeup & Makeover",
+    "message": "Looking for a pre-bridal package and traditional bridal makeover.",
+    "status": "New",
+    "createdAt": "2026-10-15T08:09:12.314Z",
+    "updatedAt": "2026-10-15T08:09:12.314Z"
+  },
+  {
+    "_id": "doc_mvbzoqfjdsy93",
+    "name": "Priya Sharma",
+    "email": "priya@test.com",
+    "phone": "+91 98765 43210",
+    "serviceOfInterest": "Bridal Makeup & Makeover",
+    "message": "Hello, I want to inquire about bridal makeover packages for next month.",
+    "status": "New",
+    "createdAt": "2026-10-17T06:02:11.023Z",
+    "updatedAt": "2026-10-17T06:02:11.023Z"
+  },
+  {
+    "_id": "doc_mvjn5sikq7m2t",
+    "name": "Priya Sharma",
+    "email": "priya.sharma@example.com",
+    "phone": "+91 98765 43210",
+    "serviceOfInterest": "Bridal Makeup & Makeover",
+    "message": "Looking for a pre-bridal package and traditional bridal makeover.",
+    "status": "New",
+    "createdAt": "2026-10-22T14:33:41.276Z",
+    "updatedAt": "2026-10-22T14:33:41.276Z"
+  },
+  {
+    "_id": "doc_mvjo40ugkt3a3",
+    "name": "Priya Sharma",
+    "email": "priya.sharma@example.com",
+    "phone": "+91 98765 43210",
+    "serviceOfInterest": "Bridal Makeup & Makeover",
+    "message": "Looking for a pre-bridal package and traditional bridal makeover.",
+    "status": "New",
+    "createdAt": "2026-10-22T15:00:18.376Z",
+    "updatedAt": "2026-10-22T15:00:18.377Z"
+  }
+]

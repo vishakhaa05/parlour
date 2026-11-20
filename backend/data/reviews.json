@@ -1,0 +1,50 @@
+[
+  {
+    "_id": "doc_mvjna0tq7a04t",
+    "author": "Sunita Mehra",
+    "rating": 5,
+    "service": "Royal HD Bridal Transformation",
+    "comment": "Meera did my bridal makeup and it was an absolute dream! Looked stunning in photos and lasted throughout the entire ceremony without smudging. 💖",
+    "verified": true,
+    "isPublished": true,
+    "date": "2026-10-12",
+    "createdAt": "2026-10-22T14:36:58.670Z",
+    "updatedAt": "2026-10-22T14:36:58.670Z"
+  },
+  {
+    "_id": "doc_mvjna0u5t8qgs",
+    "author": "Pooja Agarwal",
+    "rating": 5,
+    "service": "Glowing Facial",
+    "comment": "The organic fruit facial gave me the best radiant glow before my cousin wedding. The ambiance was calm, super hygienic, and welcoming.",
+    "verified": true,
+    "isPublished": true,
+    "date": "2026-10-14",
+    "createdAt": "2026-10-22T14:36:58.685Z",
+    "updatedAt": "2026-10-22T14:36:58.685Z"
+  },
+  {
+    "_id": "doc_mvjna0unzpn09",
+    "author": "Deepika Joshi",
+    "rating": 5,
+    "service": "Keratin Smoothing Treatment",
+    "comment": "Pooja is a miracle worker with hair! My frizzy unruly locks are now silky smooth and easy to style. Worth every single rupee.",
+    "verified": true,
+    "isPublished": true,
+    "date": "2026-10-15",
+    "createdAt": "2026-10-22T14:36:58.703Z",
+    "updatedAt": "2026-10-22T14:36:58.703Z"
+  },
+  {
+    "_id": "doc_mvjna0v0modr1",
+    "author": "Ritika Sengupta",
+    "rating": 5,
+    "service": "Rose Gold Chrome Nail Extensions",
+    "comment": "Intricate and gorgeous nail art. It has been over 3 weeks and the gel extensions are still completely intact. Very hygienic setup.",
+    "verified": true,
+    "isPublished": true,
+    "date": "2026-10-16",
+    "createdAt": "2026-10-22T14:36:58.716Z",
+    "updatedAt": "2026-10-22T14:36:58.716Z"
+  }
+]

@@ -1,0 +1,90 @@
+[
+  {
+    "_id": "doc_mvjna0q2z1yxd",
+    "name": "Pooja Sharma",
+    "role": "Master Hair Stylist & Keratin Expert",
+    "specialization": [
+      "Hair Styling",
+      "Balayage & Highlights",
+      "Keratin Treatments",
+      "Hair Spa"
+    ],
+    "experience": "8+ years",
+    "phone": "+91 98765 43221",
+    "email": "pooja.stylist@parlour.com",
+    "image": "/image2.png",
+    "status": "Active",
+    "workingHours": "09:00 AM - 07:00 PM",
+    "daysOff": [
+      "Monday"
+    ],
+    "createdAt": "2026-10-22T14:36:58.538Z",
+    "updatedAt": "2026-10-22T14:36:58.540Z"
+  },
+  {
+    "_id": "doc_mvjna0qko12on",
+    "name": "Meera Sen",
+    "role": "Senior Bridal & HD Makeup Artist",
+    "specialization": [
+      "HD Bridal Makeup",
+      "Party Glam",
+      "Traditional Makeover",
+      "Draping"
+    ],
+    "experience": "6+ years",
+    "phone": "+91 98765 43222",
+    "email": "meera.bridal@parlour.com",
+    "image": "/image3.png",
+    "status": "Active",
+    "workingHours": "10:00 AM - 08:00 PM",
+    "daysOff": [
+      "Tuesday"
+    ],
+    "createdAt": "2026-10-22T14:36:58.556Z",
+    "updatedAt": "2026-10-22T14:36:58.556Z"
+  },
+  {
+    "_id": "doc_mvjna0qyg1rtd",
+    "name": "Ananya Verma",
+    "role": "Skincare Specialist & Aesthetician",
+    "specialization": [
+      "24K Gold Facial",
+      "Acne Treatments",
+      "Organic Fruit Packs",
+      "Anti-Aging Therapy"
+    ],
+    "experience": "5+ years",
+    "phone": "+91 98765 43223",
+    "email": "ananya.skin@parlour.com",
+    "image": "/image1.png",
+    "status": "Active",
+    "workingHours": "09:30 AM - 07:30 PM",
+    "daysOff": [
+      "Wednesday"
+    ],
+    "createdAt": "2026-10-22T14:36:58.570Z",
+    "updatedAt": "2026-10-22T14:36:58.570Z"
+  },
+  {
+    "_id": "doc_mvjna0r7gfkx2",
+    "name": "Kavita Nair",
+    "role": "Nail Artist & Spa Therapist",
+    "specialization": [
+      "Gel Extensions",
+      "Chrome Nail Art",
+      "Spa Pedicure",
+      "Reflexology"
+    ],
+    "experience": "4+ years",
+    "phone": "+91 98765 43224",
+    "email": "kavita.nail@parlour.com",
+    "image": "/hero.png",
+    "status": "Active",
+    "workingHours": "10:00 AM - 08:00 PM",
+    "daysOff": [
+      "Thursday"
+    ],
+    "createdAt": "2026-10-22T14:36:58.579Z",
+    "updatedAt": "2026-10-22T14:36:58.579Z"
+  }
+]

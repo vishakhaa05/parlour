@@ -1,0 +1,45 @@
+[
+  {
+    "_id": "doc_mvjna0rhkc5m4",
+    "code": "GLOW15",
+    "discountType": "percentage",
+    "discountValue": 15,
+    "minOrderAmount": 1500,
+    "maxDiscount": 750,
+    "description": "15% OFF on all Skincare and Facial Treatments",
+    "category": "skin",
+    "validUntil": "2027-12-31",
+    "status": "Active",
+    "createdAt": "2026-10-22T14:36:58.589Z",
+    "updatedAt": "2026-10-22T14:36:58.589Z"
+  },
+  {
+    "_id": "doc_mvjna0rncjy7z",
+    "code": "BRIDAL500",
+    "discountType": "fixed",
+    "discountValue": 500,
+    "minOrderAmount": 3000,
+    "maxDiscount": 500,
+    "description": "₹500 Flat Discount on Bridal and Party Makeover Packages",
+    "category": "all",
+    "validUntil": "2027-12-31",
+    "status": "Active",
+    "createdAt": "2026-10-22T14:36:58.595Z",
+    "updatedAt": "2026-10-22T15:00:19.158Z",
+    "usedCount": 1
+  },
+  {
+    "_id": "doc_mvjna0s35nmpm",
+    "code": "WELCOME10",
+    "discountType": "percentage",
+    "discountValue": 10,
+    "minOrderAmount": 1000,
+    "maxDiscount": 500,
+    "description": "10% OFF for new visitors on your first appointment booking",
+    "category": "all",
+    "validUntil": "2027-12-31",
+    "status": "Active",
+    "createdAt": "2026-10-22T14:36:58.611Z",
+    "updatedAt": "2026-10-22T14:36:58.611Z"
+  }
+]
