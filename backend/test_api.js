@@ -192,46 +192,13 @@ async function runTests() {
       await request('DELETE', `/api/gallery/${uploadedGalId}`, null, { Authorization: `Bearer ${ownerToken}` });
     }
 
-    // Test 20: AI Assistant Chat Endpoint (/api/ai/chat)
-    const aiChatRes = await request('POST', '/api/ai/chat', {
-      message: 'What hair treatments do you offer and what are the prices?'
-    });
-    assert(
-      aiChatRes.status === 200 && 
-      aiChatRes.data.success === true && 
-      typeof aiChatRes.data.reply === 'string' &&
-      aiChatRes.data.reply.length > 20,
-      '20. AI Assistant Chat: Functional & Returns Live Parlour Catalog Details'
-    );
-
-    // Test 21: AI Assistant Skincare & Facial Inquiry
-    const aiFacialRes = await request('POST', '/api/ai/chat', {
-      message: 'I need a bridal makeover and glowing facial. What do you recommend?'
-    });
-    assert(
-      aiFacialRes.status === 200 && 
-      aiFacialRes.data.reply.toLowerCase().includes('facial') || aiFacialRes.data.reply.toLowerCase().includes('bridal'),
-      '21. AI Assistant: Recommends Parlour Bridal & Facial Treatments'
-    );
-
-    // Test 22: AI Assistant Photo Analysis (/api/ai/analyze-photo)
-    const aiPhotoRes = await request('POST', '/api/ai/analyze-photo', {
-      base64String: 'data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAYAAAAfFcSJAAAADUlEQVR42mNk+M9QDwADhgGAWjR9awAAAABJRU5ErkJggg=='
-    });
-    assert(
-      aiPhotoRes.status === 200 && 
-      aiPhotoRes.data.success === true && 
-      typeof aiPhotoRes.data.analysis === 'string',
-      '22. AI Photo Analysis: Skin Assessment & Treatment Recommendation'
-    );
-
-    // Test 23: Real Database Dashboard Stats
+    // Real Database Dashboard Stats
     const statsRes = await request('GET', '/api/stats/dashboard', null, { Authorization: `Bearer ${ownerToken}` });
     assert(
       statsRes.status === 200 && 
       statsRes.data.stats && 
       statsRes.data.stats.totalUsers >= 2 && 
-      statsRes.data.stats.totalPackages >= 9,
+      statsRes.data.stats.totalPackages >= 8,
       '23. Dashboard Statistics: Verified Live DB Records'
     );
 

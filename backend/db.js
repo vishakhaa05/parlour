@@ -256,6 +256,7 @@ async function connectDB() {
     console.log('[DB] Successfully connected to MongoDB database!');
   } catch (err) {
     isMongoConnected = false;
+    await mongoose.disconnect().catch(() => {});
     console.warn(`[DB] MongoDB not reachable (${err.message}). Using persistent local JSON store fallback.`);
   }
 
@@ -303,7 +304,7 @@ async function ensureInitialSeed() {
           duration: '45–60 mins',
           desc: 'Refresh your skin with relaxing facial treatments designed to cleanse, nourish and enhance your natural glow.',
           includes: ['Deep Pore Cleansing', 'Steam & Exfoliation', 'Nourishing Glow Mask', 'Relaxing Face & Neck Massage'],
-          image: '/images/facial-treatment.jpg',
+          image: '/image1.png',
           status: 'Active',
           isFeatured: true,
           order: 1
@@ -317,7 +318,7 @@ async function ensureInitialSeed() {
           duration: '60 mins',
           desc: 'Relaxing hair spa treatment to nourish your hair and improve its softness and shine.',
           includes: ['Scalp Detox Massage', 'Deep Conditioning Cream', 'Steam Therapy', 'Gentle Blow Dry'],
-          image: '/images/hair-spa.jpg',
+          image: '/image3.png',
           status: 'Active',
           isFeatured: true,
           order: 2
@@ -329,7 +330,7 @@ async function ensureInitialSeed() {
           duration: '30 mins',
           desc: 'Professional haircut services to give your hair a fresh and stylish look.',
           includes: ['Hair Texture Consultation', 'Precision Cut & Trimming', 'Styling & Setting'],
-          image: '/images/haircut.jpg',
+          image: '/image3.png',
           status: 'Active',
           isFeatured: true,
           order: 3
@@ -343,7 +344,7 @@ async function ensureInitialSeed() {
           duration: '60 mins',
           desc: 'Full body waxing service for smooth and well-groomed skin.',
           includes: ['Skin Pre-Cleanse & Prep', 'Gentle Organic Wax Application', 'Post-Wax Soothing Aloe Gel'],
-          image: '/images/body-wax.jpg',
+          image: '/image2.png',
           status: 'Active',
           isFeatured: true,
           order: 4
@@ -355,7 +356,7 @@ async function ensureInitialSeed() {
           duration: '60 mins',
           desc: 'Complete hand and foot care with nail grooming and a relaxing beauty treatment.',
           includes: ['Warm Herbal Soak', 'Nail Shaping & Cuticle Care', 'Exfoliating Scrub', 'Hydrating Hand & Foot Massage'],
-          image: '/images/nail-art.jpg',
+          image: '/image2.png',
           status: 'Active',
           isFeatured: true,
           order: 5
@@ -369,7 +370,7 @@ async function ensureInitialSeed() {
           duration: '60 mins',
           desc: 'Beautiful party makeup to help you look confident and elegant for special occasions.',
           includes: ['Skin Primer & Base Preparation', 'Eye Makeup & Lash Setting', 'Lip Color & Highlight', 'Long-Lasting Setting Mist'],
-          image: '/images/party-makeup.jpg',
+          image: '/image4.png',
           status: 'Active',
           isFeatured: true,
           order: 6
@@ -381,7 +382,7 @@ async function ensureInitialSeed() {
           duration: '90 mins',
           desc: 'Elegant makeup styling for your special engagement celebration.',
           includes: ['HD Flawless Skin Base', 'Contouring & Strobing', 'Dramatic Eye Styling & Lashes', 'Hairstyling Assistance'],
-          image: '/images/bridal-makeup.jpg',
+          image: '/image4.png',
           status: 'Active',
           isFeatured: true,
           order: 7
@@ -394,7 +395,7 @@ async function ensureInitialSeed() {
           duration: '120 mins',
           desc: 'Professional bridal makeup to make your special day memorable.',
           includes: ['Waterproof HD Bridal Base', 'Jewelry, Saree & Dupatta Draping', 'Premium False Lashes', 'Complimentary Guest Makeup Service'],
-          image: '/images/bridal-makeup.jpg',
+          image: '/hero.png',
           status: 'Active',
           isFeatured: true,
           order: 8

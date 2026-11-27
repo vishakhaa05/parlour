@@ -12,7 +12,7 @@
       "Nourishing Glow Mask",
       "Relaxing Face & Neck Massage"
     ],
-    "image": "/images/facial-treatment.jpg",
+    "image": "/image1.png",
     "status": "Active",
     "isFeatured": true,
     "order": 1,
@@ -32,7 +32,7 @@
       "Steam Therapy",
       "Gentle Blow Dry"
     ],
-    "image": "/images/hair-spa.jpg",
+    "image": "/image3.png",
     "status": "Active",
     "isFeatured": true,
     "order": 2,
@@ -51,7 +51,7 @@
       "Precision Cut & Trimming",
       "Styling & Setting"
     ],
-    "image": "/images/haircut.jpg",
+    "image": "/image3.png",
     "status": "Active",
     "isFeatured": true,
     "order": 3,
@@ -70,7 +70,7 @@
       "Gentle Organic Wax Application",
       "Post-Wax Soothing Aloe Gel"
     ],
-    "image": "/images/body-wax.jpg",
+    "image": "/image2.png",
     "status": "Active",
     "isFeatured": true,
     "order": 4,
@@ -90,7 +90,7 @@
       "Exfoliating Scrub",
       "Hydrating Hand & Foot Massage"
     ],
-    "image": "/images/nail-art.jpg",
+    "image": "/image2.png",
     "status": "Active",
     "isFeatured": true,
     "order": 5,
@@ -110,7 +110,7 @@
       "Lip Color & Highlight",
       "Long-Lasting Setting Mist"
     ],
-    "image": "/images/party-makeup.jpg",
+    "image": "/image4.png",
     "status": "Active",
     "isFeatured": true,
     "order": 6,
@@ -130,7 +130,7 @@
       "Dramatic Eye Styling & Lashes",
       "Hairstyling Assistance"
     ],
-    "image": "/images/bridal-makeup.jpg",
+    "image": "/image4.png",
     "status": "Active",
     "isFeatured": true,
     "order": 7,
@@ -151,7 +151,7 @@
       "Premium False Lashes",
       "Complimentary Guest Makeup Service"
     ],
-    "image": "/images/bridal-makeup.jpg",
+    "image": "/hero.png",
     "status": "Active",
     "isFeatured": true,
     "order": 8,

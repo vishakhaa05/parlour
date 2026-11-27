@@ -80,7 +80,7 @@ router.post('/', authenticateToken, requireAdmin, async (req, res) => {
       duration: duration ? duration.trim() : '45 mins',
       desc: desc.trim(),
       includes: parsedIncludes,
-      image: image || '/images/facial-treatment.jpg',
+      image: image || '/image1.png',
       status: status === 'Inactive' ? 'Inactive' : 'Active',
       isFeatured: Boolean(isFeatured),
       specialBenefit: specialBenefit ? specialBenefit.trim() : '',
