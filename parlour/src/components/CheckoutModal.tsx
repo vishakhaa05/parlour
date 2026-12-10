@@ -523,7 +523,7 @@ const Checkout: React.FC = () => {
                       <span className="absolute left-3 top-2.5 text-xs text-[#4B5563] font-medium">+91</span>
                       <input
                         type="tel"
-                        placeholder="98765 43210"
+                        placeholder="8533892772"
                         value={clientPhone}
                         onChange={(e) => setClientPhone(e.target.value)}
                         required

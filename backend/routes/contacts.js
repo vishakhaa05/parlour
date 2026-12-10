@@ -27,7 +27,7 @@ router.post('/', async (req, res) => {
       if (cleanPhone.length < 7 || cleanPhone.length > 15 || !/^\d+$/.test(cleanPhone)) {
         return res.status(400).json({
           success: false,
-          message: 'Please provide a valid phone number (e.g. +91 98765 43210).'
+          message: 'Please provide a valid phone number (e.g. +91 8533892772).'
         });
       }
     }

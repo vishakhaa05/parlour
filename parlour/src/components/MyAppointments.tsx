@@ -410,7 +410,7 @@ const MyAppointments: React.FC = () => {
                     )}
 
                     <a
-                      href={`https://wa.me/8533892772?text=${encodeURIComponent(`Hi, regarding my appointment (Ref: ${appt.bookingRef || appt._id}) for ${appt.service} on ${appt.date}...`)}`}
+                      href={`https://wa.me/918533892772?text=${encodeURIComponent(`Hi, regarding my appointment (Ref: ${appt.bookingRef || appt._id}) for ${appt.service} on ${appt.date}...`)}`}
                       target="_blank"
                       rel="noreferrer"
                       className="px-4 py-2 bg-emerald-50 hover:bg-emerald-100 text-emerald-800 rounded-xl text-xs font-semibold border border-emerald-200 transition flex items-center justify-center gap-1.5"

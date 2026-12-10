@@ -6,8 +6,8 @@ const { authenticateToken, requireAdmin } = require('../middleware/auth');
 const DEFAULT_SETTINGS = {
   parlourName: 'Shree Ambika Beauty Parlour & Spa',
   tagline: 'Beauty That Glows Naturally',
-  phone: '+91 98765 43210',
-  whatsappNumber: '8533892772',
+  phone: '+91 8533892772',
+  whatsappNumber: '918533892772',
   email: 'shreeambika@gmail.com',
   address: 'Jhajhar, Bulandsher',
   timings: 'Monday - Sunday: 9:00 AM - 8:00 PM',
@@ -16,7 +16,7 @@ const DEFAULT_SETTINGS = {
   socialLinks: {
     // instagram: 'https://instagram.com/shreeambikabeauty',
     // facebook: 'https://facebook.com/shreeambikabeauty',
-    whatsapp: 'https://wa.me/8533892772'
+    whatsapp: 'https://wa.me/918533892772'
   }
 };
 

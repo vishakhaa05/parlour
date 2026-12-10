@@ -165,8 +165,8 @@ const AdminDashboard: React.FC = () => {
   const [, setSettings] = useState<SettingItem>({
     parlourName: 'Shree Ambika Beauty Parlour & Spa',
     tagline: 'Beauty That Glows Naturally',
-    phone: '+91 98765 43210',
-    whatsappNumber: '8533892772',
+    phone: '+91 8533892772',
+    whatsappNumber: '918533892772',
     email: 'shreeambika@gmail.com',
     address: 'Jhajhar, Bulandsher',
     timings: 'Monday - Sunday: 9:00 AM - 8:00 PM',
@@ -176,8 +176,8 @@ const AdminDashboard: React.FC = () => {
   const [settingsForm, setSettingsForm] = useState<SettingItem>({
     parlourName: 'Shree Ambika Beauty Parlour & Spa',
     tagline: 'Beauty That Glows Naturally',
-    phone: '+91 98765 43210',
-    whatsappNumber: '8533892772',
+    phone: '+91 8533892772',
+    whatsappNumber: '918533892772',
     email: 'shreeambika@gmail.com',
     address: 'Jhajhar, Bulandsher',
     timings: 'Monday - Sunday: 9:00 AM - 8:00 PM',
@@ -2017,7 +2017,7 @@ const AdminDashboard: React.FC = () => {
                     />
                   </div>
                   <div>
-                    <label className="block text-xs font-semibold text-gray-700 mb-1">WhatsApp Number (e.g. 8533892772)</label>
+                    <label className="block text-xs font-semibold text-gray-700 mb-1">WhatsApp Number (e.g. 918533892772)</label>
                     <input
                       type="text"
                       required
@@ -2546,7 +2546,7 @@ const AdminDashboard: React.FC = () => {
                   <input
                     type="tel"
                     required
-                    placeholder="+91 98765 43210"
+                    placeholder="+91 8533892772"
                     value={walkInForm.phone}
                     onChange={(e) => setWalkInForm({ ...walkInForm, phone: e.target.value })}
                     className="w-full px-3 py-2 border border-gray-200 rounded-xl text-sm focus:outline-none focus:ring-2 focus:ring-pink-300"
@@ -2839,7 +2839,7 @@ const AdminDashboard: React.FC = () => {
                   <label className="block text-xs font-semibold text-gray-700 mb-1">Phone</label>
                   <input
                     type="tel"
-                    placeholder="+91 98765 43211"
+                    placeholder="+91 8533892772"
                     value={staffForm.phone}
                     onChange={(e) => setStaffForm({ ...staffForm, phone: e.target.value })}
                     className="w-full px-3 py-2 border border-gray-200 rounded-xl text-sm focus:outline-none focus:ring-2 focus:ring-pink-300"

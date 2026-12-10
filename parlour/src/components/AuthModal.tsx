@@ -148,7 +148,7 @@ const AuthModal: React.FC = () => {
                     <Phone className="w-4 h-4 text-[#4B5563] absolute left-3.5 top-3.5" />
                     <input
                       type="tel"
-                      placeholder="+91 98765 43210"
+                      placeholder="+91 8533892772"
                       value={phone}
                       onChange={(e) => setPhone(e.target.value)}
                       className="w-full pl-10 pr-4 py-2.5 bg-white border border-[#FCE7F0] rounded-xl text-sm text-[#1F2937] focus:outline-none focus:ring-2 focus:ring-[#FA4D89]/30 focus:border-[#FA4D89] transition"
