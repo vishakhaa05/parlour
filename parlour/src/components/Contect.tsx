@@ -160,7 +160,7 @@ const Contact: React.FC = () => {
               <div>
                 <h4 className="font-serif font-bold text-base text-[#1F2937]">Salon Address</h4>
                 <p className="text-sm text-[#4B5563] mt-1 leading-relaxed">
-                  Shop No. 12, Ambika Galleria, Main Road, City Center
+                  Jhajhar, Bulandsher
                 </p>
                 <span className="text-[11px] text-[#FA4D89] font-semibold block mt-1.5">
                   Centrally located with convenient parking
@@ -192,14 +192,14 @@ const Contact: React.FC = () => {
               <div className="flex-1">
                 <h4 className="font-serif font-bold text-base text-[#1F2937]">Telephone & Inquiries</h4>
                 <a 
-                  href="tel:+919876543210" 
+                  href="tel:+918533892772" 
                   className="text-sm font-semibold text-[#1F2937] hover:text-[#FA4D89] block mt-1"
                 >
-                  +91 98765 43210
+                  +91 8533892772
                 </a>
                 <div className="pt-2 flex items-center gap-3">
                   <a
-                    href="https://wa.me/919876543210"
+                    href="https://wa.me/918533892772"
                     target="_blank"
                     rel="noreferrer"
                     className="inline-flex items-center gap-1.5 text-xs text-emerald-700 bg-emerald-50 px-3 py-1 rounded-full border border-emerald-200 font-semibold hover:bg-emerald-100 transition"

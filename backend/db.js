@@ -668,16 +668,16 @@ async function ensureInitialSeed() {
           parlourName: 'Shree Ambika Beauty Parlour & Spa',
           tagline: 'Beauty That Glows Naturally',
           phone: '+91 98765 43210',
-          whatsappNumber: '919876543210',
+          whatsappNumber: '8533892772',
           email: 'shreeambika@gmail.com',
-          address: 'Shop No. 12, Ambika Galleria, Main Road, City Center',
+          address: 'Jhajhar, Bulandsher',
           timings: 'Monday - Sunday: 9:00 AM - 8:00 PM',
           cancellationPolicy: 'Free cancellation or rescheduling up to 2 hours before your scheduled appointment.',
           currency: 'INR (₹)',
           socialLinks: {
             instagram: 'https://instagram.com/shreeambikabeauty',
             facebook: 'https://facebook.com/shreeambikabeauty',
-            whatsapp: 'https://wa.me/919876543210'
+            whatsapp: 'https://wa.me/8533892772'
           }
         }
       };

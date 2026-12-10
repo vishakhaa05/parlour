@@ -38,6 +38,13 @@ export const AuthProvider: React.FC<{ children: React.ReactNode }> = ({ children
   const [isAuthModalOpen, setIsAuthModalOpen] = useState(false);
   const [authModalMode, setAuthModalMode] = useState<'login' | 'register'>('login');
 
+  const clearSession = () => {
+    localStorage.removeItem('parlour_token');
+    localStorage.setItem('isAdmin', 'false');
+    setToken(null);
+    setUser(null);
+  };
+
   // Verify session on mount
   useEffect(() => {
     const verifyUser = async () => {
@@ -55,11 +62,11 @@ export const AuthProvider: React.FC<{ children: React.ReactNode }> = ({ children
           // Set legacy flag for backward compatibility
           localStorage.setItem('isAdmin', String(res.user.role === 'owner' || res.user.role === 'admin'));
         } else {
-          logout();
+          clearSession();
         }
       } catch {
-        // Expired or invalid token
-        logout();
+        // Expired or invalid token - clear silently without showing sign-out toast
+        clearSession();
       } finally {
         setIsLoading(false);
       }

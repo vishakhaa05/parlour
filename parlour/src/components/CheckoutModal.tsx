@@ -339,7 +339,7 @@ const Checkout: React.FC = () => {
               )}
 
               <a
-                href={`https://wa.me/919876543210?text=${encodeURIComponent(`Hi Shree Ambika Parlour! I have booked an appointment (Ref: ${confirmedBooking.bookingRef}) for ${confirmedBooking.service} on ${confirmedBooking.date} at ${confirmedBooking.time}. Please confirm my booking! ✨`)}`}
+                href={`https://wa.me/918533892772?text=${encodeURIComponent(`Hi Shree Ambika Parlour! I have booked an appointment (Ref: ${confirmedBooking.bookingRef}) for ${confirmedBooking.service} on ${confirmedBooking.date} at ${confirmedBooking.time}. Please confirm my booking! ✨`)}`}
                 target="_blank"
                 rel="noreferrer"
                 className="flex-1"

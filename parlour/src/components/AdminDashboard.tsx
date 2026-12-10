@@ -166,9 +166,9 @@ const AdminDashboard: React.FC = () => {
     parlourName: 'Shree Ambika Beauty Parlour & Spa',
     tagline: 'Beauty That Glows Naturally',
     phone: '+91 98765 43210',
-    whatsappNumber: '919876543210',
+    whatsappNumber: '8533892772',
     email: 'shreeambika@gmail.com',
-    address: 'Shop No. 12, Ambika Galleria, Main Road, City Center',
+    address: 'Jhajhar, Bulandsher',
     timings: 'Monday - Sunday: 9:00 AM - 8:00 PM',
     cancellationPolicy: 'Free cancellation or rescheduling up to 2 hours before your scheduled appointment.',
     currency: 'INR (₹)'
@@ -177,9 +177,9 @@ const AdminDashboard: React.FC = () => {
     parlourName: 'Shree Ambika Beauty Parlour & Spa',
     tagline: 'Beauty That Glows Naturally',
     phone: '+91 98765 43210',
-    whatsappNumber: '919876543210',
+    whatsappNumber: '8533892772',
     email: 'shreeambika@gmail.com',
-    address: 'Shop No. 12, Ambika Galleria, Main Road, City Center',
+    address: 'Jhajhar, Bulandsher',
     timings: 'Monday - Sunday: 9:00 AM - 8:00 PM',
     cancellationPolicy: 'Free cancellation or rescheduling up to 2 hours before your scheduled appointment.',
     currency: 'INR (₹)'
@@ -2017,7 +2017,7 @@ const AdminDashboard: React.FC = () => {
                     />
                   </div>
                   <div>
-                    <label className="block text-xs font-semibold text-gray-700 mb-1">WhatsApp Number (e.g. 919876543210)</label>
+                    <label className="block text-xs font-semibold text-gray-700 mb-1">WhatsApp Number (e.g. 8533892772)</label>
                     <input
                       type="text"
                       required
