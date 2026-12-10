@@ -13,7 +13,8 @@ const allowedOrigins = [
   'http://localhost:3000',
   'http://localhost:5000',
   'http://127.0.0.1:5173',
-  'http://127.0.0.1:3000'
+  'http://127.0.0.1:3000',
+  ...(process.env.CLIENT_URL ? [process.env.CLIENT_URL.replace(/\/+$/, '')] : [])
 ];
 
 app.use(cors({
@@ -34,7 +35,15 @@ app.use(cors({
 app.use(express.json({ limit: '50mb' }));
 app.use(express.urlencoded({ limit: '50mb', extended: true }));
 
-// Health check endpoint
+// Root & Health check endpoints
+app.get('/', (req, res) => {
+  res.json({
+    status: 'ok',
+    service: 'Parlour Backend API',
+    apiBase: '/api'
+  });
+});
+
 app.get('/health', (req, res) => {
   res.json({ 
     status: 'ok', 
@@ -43,8 +52,9 @@ app.get('/health', (req, res) => {
   });
 });
 
-// API Routes
+// API Routes (primary /api prefix + root fallback for clients configured without /api)
 app.use('/api', apiRoutes);
+app.use('/', apiRoutes);
 
 // Global Error Handler
 app.use((err, req, res, next) => {

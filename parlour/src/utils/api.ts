@@ -1,5 +1,6 @@
 // API Configuration and Utility Helpers
-const API_BASE_URL = import.meta.env.VITE_API_URL || 'http://localhost:5000/api';
+const rawBaseUrl = (import.meta.env.VITE_API_URL || 'http://localhost:5000/api').trim().replace(/\/+$/, '');
+const API_BASE_URL = rawBaseUrl.endsWith('/api') ? rawBaseUrl : `${rawBaseUrl}/api`;
 
 export function getAuthHeader(): Record<string, string> {
   const token = localStorage.getItem('parlour_token');
